@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>PAIISE | Ultra Experiência</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body class="loading">
+
+    <div id="intro-screen">
+        <video id="intro-video" autoplay muted playsinline>
+            <source src="video.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <header class="main-header" id="navbar">
+        <div class="header-container">
+            <div class="logo">PAIISE</div>
+            <a href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" class="cta-button shadow-drop">
+                ASSINE AGORA
+            </a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="video-background">
+            <div id="hero-player"></div>
+        </div>
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <span class="badge">O primeiro e único acesso definitivo</span>
+                <h1>Que Unifica Todas as Streaming em uma só Interface.</h1>
+                <p>Sem mensalidades acumuladas, sem travas, sem limites.</p>
+                <div class="hero-actions">
+                    <a href="https://apv-empresas.github.io/PAIISE-demonstracao/" target="_blank" rel="noopener" class="btn-play">▶ Clique e Assista a Esse Episódio AGORA.</a>
+                    <button class="btn-info" onclick="openTextModal('sobre')">ⓘ Saiba Mais</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <div class="shelf">
+            <h2 class="shelf-title">Tendências em Alta</h2>
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="movie-card" onclick="openVideoModal('hmfyruLRM7I')">
+                            <img src="https://m.media-amazon.com/images/M/MV5BNGZjZGUxYjMtNDBmYi00N2JmLTk5OTEtNDQzNDliMWMzZWUyXkEyXkFqcGc@._V1_.jpg" alt="Poster">
+                            <div class="play-wrapper"><div class="play-button-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14V19.14L19 12.14L8 5.14Z" /></svg></div></div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="movie-card" onclick="openVideoModal('XzbWryxxn0c')">
+                            <img src="https://m.media-amazon.com/images/M/MV5BMGRlZDE2ZGEtZTU5Mi00ODdkLWFmMTEtY2UwMmViNWNmZjczXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Poster">
+                            <div class="play-wrapper"><div class="play-button-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14V19.14L19 12.14L8 5.14Z" /></svg></div></div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="movie-card" onclick="openVideoModal('ZH9zAtlrIWE')">
+                            <img src="https://image.tmdb.org/t/p/w342/7ObYQlxM29YYatbAsclcW2Pgu7J.jpg" alt="Poster">
+                            <div class="play-wrapper"><div class="play-button-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14V19.14L19 12.14L8 5.14Z" /></svg></div></div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="movie-card" onclick="openVideoModal('sdX0hsvjEvU')">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmG5xkSdVrhwO00Y2kp_OZ7RMuzig3LhO8lQ&s" alt="Poster">
+                            <div class="play-wrapper"><div class="play-button-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14V19.14L19 12.14L8 5.14Z" /></svg></div></div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="movie-card" onclick="openVideoModal('HfCVDBe-V4E')">
+                            <img src="https://cinepop.com.br/wp-content/uploads/2026/02/maquina-de-guerra.webp" alt="Poster">
+                            <div class="play-wrapper"><div class="play-button-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14V19.14L19 12.14L8 5.14Z" /></svg></div></div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="movie-card" onclick="openVideoModal('kPySvWb4UVI')">
+                            <img src="https://cinepop.com.br/wp-content/uploads/2025/12/supergirl-poster.jpg" alt="Poster">
+                            <div class="play-wrapper"><div class="play-button-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14V19.14L19 12.14L8 5.14Z" /></svg></div></div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="movie-card" onclick="openVideoModal('mAG6wr1Nyus')">
+                            <img src="https://cinepop.com.br/wp-content/uploads/2024/01/avatar-poster.jpg.webp" alt="Poster">
+                            <div class="play-wrapper"><div class="play-button-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14V19.14L19 12.14L8 5.14Z" /></svg></div></div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="movie-card" onclick="openVideoModal('ZrWFRCs99bY')">
+                            <img src="https://ingresso-a.akamaihd.net/prd/img/movie/panico-7/8245e833-3374-469f-90a7-cd9d4329745b.webp" alt="Poster">
+                            <div class="play-wrapper"><div class="play-button-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14V19.14L19 12.14L8 5.14Z" /></svg></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+        <section class="stats-strip" aria-label="Números do serviço">
+  <div class="stats-wrap">
+
+    <div class="stat-item">
+      <div class="stat-number">
+        <span class="stat-plus">+</span>
+        <span class="countup" data-target="4000" data-suffix="" data-duration="1600">0</span>
+      </div>
+      <p class="stat-label">canais abertos e fechados</p>
+    </div>
+
+    <div class="stat-divider"></div>
+
+    <div class="stat-item">
+      <div class="stat-number">
+        <span class="stat-plus">+</span>
+        <span class="countup" data-target="47000" data-suffix="" data-duration="1800">0</span>
+      </div>
+      <p class="stat-label">filmes e séries</p>
+    </div>
+
+    <div class="stat-divider"></div>
+
+    <div class="stat-item">
+      <div class="stat-number">
+        <span class="stat-plus">+</span>
+        <span class="countup" data-target="500" data-suffix="" data-duration="1400">0</span>
+      </div>
+      <p class="stat-label">novelas</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+    <section class="partners-section">
+        <div class="partners-header">
+            <h2 class="partners-title">Smart, ROKU, PC, ANDROID, IOS.</h2>
+            <p class="partners-subtitle">Integração nativa com as maiores plataformas de streaming do mundo</p>
+        </div>
+
+        <div class="logos-slider">
+            <div class="logos-track">
+                <div class="logo-item"><img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix"></div>
+                <div class="logo-item"><img src="amazom.png" alt="Amazon Prime"></div>
+                <div class="logo-item"><img src="https://www.apple.com/tv-pr/about-assets/images/logo/Apple_TV_Plus_logo_About.png.large.png" alt="Apple TV"></div>
+                <div class="logo-item"><img src="https://www.pngall.com/wp-content/uploads/15/HBO-Logo-PNG-Image.png" alt="HBO Max"></div>
+                <div class="logo-item"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Paramount_Plus.svg" alt="Paramount"></div>
+                <div class="logo-item"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Disney%2B_logo.svg" alt="Disney Plus"></div>
+                <div class="logo-item"><img src="anime.png" alt="Crunchyroll"></div>
+                <div class="logo-item"><img src="telecine.png" alt="Telecine"></div>
+
+                <div class="logo-item"><img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix"></div>
+                <div class="logo-item"><img src="amazom.png" alt="Amazon Prime"></div>
+                <div class="logo-item"><img src="https://www.apple.com/tv-pr/about-assets/images/logo/Apple_TV_Plus_logo_About.png.large.png" alt="Apple TV"></div>
+                <div class="logo-item"><img src="https://www.pngall.com/wp-content/uploads/15/HBO-Logo-PNG-Image.png" alt="HBO Max"></div>
+                <div class="logo-item"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Paramount_Plus.svg" alt="Paramount"></div>
+                <div class="logo-item"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Disney%2B_logo.svg" alt="Disney Plus"></div>
+                <div class="logo-item"><img src="anime.png" alt="Crunchyroll"></div>
+                <div class="logo-item"><img src="telecine.jpg" alt="Telecine"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="app-explanation">
+        <div class="container-explanation">
+            <h2 class="explanation-title">Como funciona o Ecossistema PAIISE</h2>
+            <div class="video-wrapper-modern">
+                <iframe 
+                    src="https://www.youtube.com/embed/cyriUkF9zuE?rel=0&modestbranding=1" 
+                    title="Explicação App" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="explanation-text-box">
+                <p class="explanation-desc">
+                    Tenha o cinema na sua casa com o ecossistema PAIISE. Acesse canais premium, esportes ao vivo e uma biblioteca infinita de filmes e séries com qualidade Ultra HD. Esqueça a troca de aplicativos; aqui, tudo o que você quer assistir já está reunido em uma interface única e poderosa.
+                </p>
+                <a href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" class="cta-button-large">
+                    QUERO COMEÇAR AGORA
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div id="videoModal" class="modal-overlay" onclick="closeAllModals(event)">
+        <div class="modal-container video-container">
+            <span class="close-btn">&times;</span>
+            <div id="modal-player-container"></div>
+        </div>
+    </div>
+
+    <div id="textModal" class="modal-overlay" onclick="closeAllModals(event)">
+        <div class="modal-container text-container">
+            <span class="close-btn">&times;</span>
+            <div class="text-content">
+                <h2 id="text-title">Carregando...</h2>
+                <div id="text-body" class="scrollable-text"></div>
+            </div>
+        </div>
+    </div>
+
+            <section class="stopthink-section" aria-label="Comparação de custos">
+  <div class="stopthink-wrap">
+
+    <h2 class="stopthink-title">
+      Se você fosse pagar cada plataforma separadamente…
+      <span class="stopthink-title-strong">seu bolso sentiria.</span>
+    </h2>
+
+    <p class="stopthink-price-top">
+      Você chegaria perto de <span class="price-bad">R$ 537/mês</span>
+    </p>
+
+    <div class="stopthink-logos" role="list">
+      <a class="logo-pill" role="listitem" href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" rel="noopener">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix">
+      </a>
+
+      <a class="logo-pill" role="listitem" href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" rel="noopener">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/3840px-Amazon_Prime_Video_logo.svg.png" alt="Prime Video">
+      </a>
+
+      <a class="logo-pill" role="listitem" href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" rel="noopener">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/HBO_Max_Logo_%28October_2019%29.svg" alt="Max">
+      </a>
+
+      <a class="logo-pill" role="listitem" href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" rel="noopener">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Disney%2B_logo.svg" alt="Disney+">
+      </a>
+
+      <a class="logo-pill" role="listitem" href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" rel="noopener">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/AppleTVLogo.svg/960px-AppleTVLogo.svg.png" alt="Apple TV+">
+      </a>
+
+      <a class="logo-pill" role="listitem" href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" rel="noopener">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Paramount_Plus.svg" alt="Paramount+">
+      </a>
+
+      <span class="logo-pill more" role="listitem" aria-label="E muito mais">
+        E muito mais…
+      </span>
+    </div>
+
+    <div class="stopthink-divider"></div>
+
+    <h3 class="stopthink-subtitle">
+      Com o ecossistema <span class="brand">PAIISE</span>, você simplifica tudo…
+    </h3>
+
+    <p class="stopthink-price-bottom">
+      e paga apenas <span class="price-good">R$ 34,80/mês</span>
+    </p>
+
+    <a href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" rel="noopener" target="_blank" rel="noopener" class="stopthink-cta">
+  QUERO ASSINAR AGORA
+</a>
+
+    <p class="stopthink-footnote">
+      Pare 5 segundos. Pense no que você paga todo mês. Agora pense em ter tudo em um só lugar.
+    </p>
+
+  </div>
+</section>
+
+
+
+    <section class="premium-channels">
+        <div class="channels-header">
+            <h2 class="shelf-title">Canais Premium</h2>
+            <p class="subtitle">Acesse a todos os canais Fechados e Abertos.</p>
+        </div>
+
+        <div class="channels-grid">
+            <a href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" class="channel-card">
+                <div class="channel-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Warner_Bros._Pictures_2023_%28Alt%29.svg" alt="Warner_Bros">
+                </div>
+                <div class="channel-info">
+                    <h3>Warner Bros</h3>
+                    <p>Filmes Aclamados Pela Crítica.</p>
+                </div>
+            </a>
+
+            <a href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" class="channel-card">
+                <div class="channel-logo">
+                    <img src="https://logos-world.net/wp-content/uploads/2023/03/Space-Logo.png" alt="Space">
+                </div>
+                <div class="channel-info">
+                    <h3>Space</h3>
+                    <p>Só filmão.</p>
+                </div>
+            </a>
+
+            <a href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" class="channel-card">
+                <div class="channel-logo">
+                    <img src="https://yt3.googleusercontent.com/P3lyyW2TyAtBDQ5AytYOB9q4V5rjy9iZXVtOkvxzjuWRb_b8J9Z12Lkckt73N-H9UFHcmqP6-g=s900-c-k-c0x00ffffff-no-rj" alt="Paramount">
+                </div>
+                <div class="channel-info">
+                    <h3>Paramount</h3>
+                    <p>Filmes Selecionados.</p>
+                </div>
+            </a>
+
+            <a href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" class="channel-card">
+                <div class="channel-logo">
+                    <img src="https://s2-globo-play.glbimg.com/PNYGJPcIFclFy6eo07yMygG9Ugc=/285x285/filters:quality(100)/https://s2-globo-play.glbimg.com/ghefqB4LzY9j9W3xl8xy1i6H9ro=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/m/A/oHyVsASHiae1z7QWEiXQ/pipoca.png" alt="telecine pipoca">
+                </div>
+                <div class="channel-info">
+                    <h3>Telecine</h3>
+                    <p>Todos os Telecines.</p>
+                </div>
+            </a>
+
+            <a href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" class="channel-card">
+                <div class="channel-logo">
+                    <img src="https://www.citypng.com/public/uploads/preview/hd-hbo-white-logo-transparent-background-701751694708059eqwbw0wzhn.png" alt="hbo">
+                </div>
+                <div class="channel-info">
+                    <h3>HBO</h3>
+                    <p>Todos os Canais.</p>
+                </div>
+            </a>
+
+            <a href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" class="channel-card">
+                <div class="channel-logo">
+                    <img src="https://t2.tudocdn.net/521293?w=1200&h=1200" alt="megapix">
+                </div>
+                <div class="channel-info">
+                    <h3>MEGAPIX</h3>
+                    <p>Seleção de Filmes a Dedo.</p>
+                </div>
+            </a>
+
+             <a href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" class="channel-card">
+                <div class="channel-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/d/dc/Universal_TV_Logo_2018.png" alt="universal">
+                </div>
+                <div class="channel-info">
+                    <h3>UNIVERSAL TV</h3>
+                    <p>Ainda Melhor.</p>
+                </div>
+            </a>
+
+            <a href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" class="channel-card">
+                <div class="channel-logo">
+                    <img src="https://e7.pngegg.com/pngimages/733/502/png-clipart-tnt-series-turner-broadcasting-system-television-logo-comedy-miscellaneous-text.png" alt="TNT">
+                </div>
+                <div class="channel-info">
+                    <h3>TNT</h3>
+                    <p>Filmes de Maior Sucesso.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section class="sports-channels" id="esportes">
+        <div class="container">
+            <h2 class="shelf-title">Canais de Esportes Ao Vivo</h2>
+            <p class="section-subtitle">A maior cobertura esportiva do planeta, sem atrasos e em Ultra HD.</p>
+            
+            <div class="sports-grid">
+                <div class="sport-card">
+                    <div class="sport-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/ESPN_wordmark.svg" alt="ESPN">
+                    </div>
+                    <h3>ESPN HD</h3>
+                    <p>O melhor da NBA, NFL e futebol europeu.</p>
+                </div>
+
+                <div class="sport-card">
+                    <div class="sport-logo">
+                        <img src="https://logodownload.org/wp-content/uploads/2017/07/sportv-logo-7-1.png" alt="SporTV">
+                    </div>
+                    <h3>SporTV 1, 2 e 3</h3>
+                    <p>Cobertura completa de todos os esportes nacionais.</p>
+                </div>
+
+                <div class="sport-card">
+                    <div class="sport-logo">
+                        <img src="https://cdn.freebiesupply.com/images/large/2x/premier-league-logo-png-transparent.png" alt="premier-league">
+                    </div>
+                    <h3>Premier League</h3>
+                    <p>Futebol Internacionaltodos os Jogos.</p>
+                </div>
+
+                <div class="sport-card">
+                    <div class="sport-logo">
+                        <img src="https://images.seeklogo.com/logo-png/27/2/fox-sports-logo-png_seeklogo-270420.png" alt="Fox Sports">
+                    </div>
+                    <h3>Fox Sports</h3>
+                    <p>Libertadores e as maiores lutas do mundo.</p>
+                </div>
+
+                <div class="sport-card">
+                    <div class="sport-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Canal-combate-logo.png" alt="Combate">
+                    </div>
+                    <h3>Combate</h3>
+                    <p>O canal oficial das artes marciais.</p>
+                </div>
+
+                <div class="sport-card">
+                    <div class="sport-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/UFC_Logo.png" alt="UFC">
+                    </div>
+                    <h3>UFC 1</h3>
+                    <p>O maior evento de MMA na sua casa.</p>
+                </div>
+
+                <div class="sport-card">
+                    <div class="sport-logo">
+                        <img src="https://i.pinimg.com/736x/59/54/29/5954296a5007cc5a0858de17ad8efbce.jpg" alt="Champions_League">
+                    </div>
+                    <h3>Champions_League</h3>
+                    <p>O Melhor do Futebol Mundial.</p>
+                </div>
+
+                <div class="sport-card">
+                    <div class="sport-logo">
+                        <img src="https://static-wbd-cdn.wbd.com/s3_assets/wp-content/uploads/2024/01/TNT-Sports-Logo.png" alt="TNT Sports">
+                    </div>
+                    <h3>TNT Sports</h3>
+                    <p>Champions League ao vivo e exclusiva.</p>
+                </div>
+
+                <div class="sport-card">
+                    <div class="sport-logo">
+                        <img src="https://images.seeklogo.com/logo-png/38/2/campeonato-brasileiro-serie-a-logo-png_seeklogo-384072.png" alt="brasileiro">
+                    </div>
+                    <h3>Todos os Campeonatos do Pais,</h3>
+                    <p>Brasileirão A e B, Libertadores, Copa do Brasil, SulamericanA e MUITO MAIS.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="ultimate-stream-section" aria-label="Conteúdo completo em uma plataforma">
+  <div class="ultimate-overlay"></div>
+
+  <div class="ultimate-content">
+    <h2 class="ultimate-title">
+      O conteúdo de todos os aplicativos de streaming
+      <span class="ultimate-highlight">em uma única plataforma</span>
+    </h2>
+  </div>
+
+  <div class="ultimate-wall">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgZgMNA_FFxUfspRzE6xG0a-Ku4tmOchX2FA&s" alt="">
+    <img src="https://wwwimage-intl.pplusstatic.com/thumbnails/photos/w370-q80/pplcrn/2025/11/07/65eda7f0-6696-41b1-8940-43625154a0dd.jpg?format=webp" alt="">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTOePd9Sixgwl87Cff_RfxXSKYvF81tfzquA&s" alt="">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZNs1jeuQHJsZlL2m7IJ-wIr7eIRR4wWbTRw&s" alt="">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD7rOKM7u51pZHWEXONvTT4KkTBeopSFRKUQ&s" alt="">
+    <img src="https://br.web.img2.acsta.net/pictures/19/07/10/20/01/2331295.jpg" alt="">
+    <img src="https://br.web.img2.acsta.net/img/0a/49/0a4956ed2afe35d8b656e01339a1f52c.jpg" alt="">
+    <img src="https://lumiere-a.akamaihd.net/v1/images/image003_919d6a7a.jpeg?region=0,0,970,1212" alt="">
+    <img src="https://image.tmdb.org/t/p/w500/b5pl6GmQmTCHmZKEBhXPN0gmoAq.jpg" alt="">
+  </div>
+</section>
+
+<section class="anime-hero-section">
+    <div class="anime-full-overlay"></div>
+    
+    <div class="anime-hero-container">
+        <div class="anime-hero-content">
+            <div class="netflix-badge-group">
+                <span class="n-icon">P</span>
+                <span class="n-label">ANIMES</span>
+            </div>
+            
+            <h2 class="anime-hero-title">O PODER DOS <br><span>IMORTAIS</span></h2>
+            
+            <p class="anime-hero-description">
+                Assista à maior coleção de animes do planeta. Produções originais, simulcasts e clássicos remasterizados em 4K HDR. A experiência definitiva para o verdadeiro fã de animação japonesa.
+            </div>
+
+            <div class="anime-hero-meta">
+                <span class="meta-year">2026</span>
+                <span class="meta-age">16+</span>
+                <span class="meta-quality">Ultra HD 4K</span>
+            </div>
+
+            <a href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe" target="_blank" class="btn-netflix-rounded">
+                <span class="play-icon">▶</span> ASSINE AGORA
+                <div class="shine-effect"></div>
+            </a>
+        </div>
+    </div>
+</section>
+
+
+    <section class="guarantee-section">
+        <div class="guarantee-container">
+            <div class="guarantee-visual">
+                <div class="guarantee-badge">
+                    <div class="badge-content">
+                        <span class="badge-number">7</span>
+                        <span class="badge-days">DIAS</span>
+                    </div>
+                    <div class="badge-ring"></div>
+                </div>
+            </div>
+
+            <div class="guarantee-info">
+                <div class="rating-box">
+                    <div class="google-stars">
+                        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                    <span class="google-text">Avaliação 4.8/5 </span>
+                </div>
+
+                <h2 class="guarantee-title">Risco Zero: Sua Satisfação ou seu Dinheiro de Volta</h2>
+                <p class="guarantee-text">
+                    Temos tanta confiança na qualidade do nosso ecossistema que oferecemos uma <strong>garantia incondicional de 7 dias</strong>. Explore todos os conteúdos, teste a integração e sinta a experiência. Se você não ficar completamente maravilhado, devolvemos 100% do seu investimento. Sem perguntas, sem letras miúdas.
+                </p>
+                
+                <div class="security-badges">
+                    <span class="security-item">🔒 Pagamento Criptografado</span>
+                    <span class="security-item">🛡️ Acesso Imediato</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="netflix-reviews">
+        <div class="reviews-wrapper">
+            <div class="reviews-header-info">
+                <span class="ultra-badge">FEEDBACK REAL</span>
+                <h2 class="shelf-title">Aprovado pela Comunidade</h2>
+            </div>
+
+            <div class="swiper-container-main">
+                <div class="swiper netflixSwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="netflix-card" data-tilt>
+                                <img src="1.jpg" alt="Avaliação">
+                                <div class="card-overlay-glow"></div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="netflix-card" data-tilt>
+                                <img src="2.jpg" alt="Avaliação">
+                                <div class="card-overlay-glow"></div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="netflix-card" data-tilt>
+                                <img src="3.jpg" alt="Avaliação">
+                                <div class="card-overlay-glow"></div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="netflix-card" data-tilt>
+                                <img src="4.jpg" alt="Avaliação">
+                                <div class="card-overlay-glow"></div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="netflix-card" data-tilt>
+                                <img src="5.jpg" alt="Avaliação">
+                                <div class="card-overlay-glow"></div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="netflix-card" data-tilt>
+                                <img src="6.jpg" alt="Avaliação">
+                                <div class="card-overlay-glow"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-button-next custom-nav"></div>
+                <div class="swiper-button-prev custom-nav"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="offer-container">
+        <div class="premium-card">
+            <div class="card-glow-bg"></div>
+            
+            <div class="card-header">
+                <span class="offer-badge">OFERTA EXCLUSIVA</span>
+                <h2 class="card-main-title">Plano PAIISE</h2>
+                <p class="card-subtitle">Acesso na hora para um entretenimento digital incrível.</p>
+            </div>
+
+            <div class="card-features">
+                <ul>
+                    <li><span class="check-icon">✓</span> Sem Fidelidade</li>
+                    <li><span class="check-icon">✓</span> 2 Telas SimultanÊas</li>
+                    <li><span class="check-icon">✓</span> Integração IA Multi-plataforma</li>
+                    <li><span class="check-icon">✓</span> Suporte Online</li>
+                    <li><span class="check-icon">✓</span> 7 Dias de Garantia Incondicional</li>
+                    <li><span class="check-icon">✓</span> Mais de 60 mil Conteúdos</li>
+                    <li><span class="check-icon">✓</span> Qualidade SD/HD/FHD/4K</li>
+                    <li><span class="check-icon">✓</span> Assista na Smart Tv</li>
+                    <li><span class="check-icon">✓</span> Assista no Smartphone</li>
+                    <li><span class="check-icon">✓</span> Assista na TV Box</li>
+                    <li><span class="check-icon">✓</span> Assista no computador</li>
+                    
+                </ul>
+            </div>
+
+            <div class="card-pricing">
+                <div class="price-box">
+                    <span class="currency">de R$59,80 POR </span>
+                    <span class="price-value">34,80</span>
+                    <span class="period">/mês</span>
+                </div>
+                <p class="savings-info">Você economiza R$ 25,00 por mês</p>
+            </div>
+
+            <div class="card-footer">
+                <!-- ALTERAÇÃO PEDIDA: este botão agora abre o POPUP (parabéns + fogos/confetes) -->
+                <a href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe"
+                   target="_blank"
+                   class="main-cta-btn"
+                   id="offerTrigger">
+                    <span>ASSINE AGORA</span>
+                    <svg viewBox="0 0 24 24" class="arrow-icon"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+                </a>
+
+                <div class="payment-methods">
+                    <img src=" " alt="">
+                    <img src=" " alt="">
+                    <img src=" " alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+        <div class="payment-mini">
+  <p class="payment-mini-title">Formas de pagamento</p>
+
+  <div class="payment-mini-grid">
+    <div class="pay-mini-item">
+      <span class="pay-mini-icon" aria-hidden="true">💳</span>
+      <span class="pay-mini-label">Crédito</span>
+    </div>
+
+    <div class="pay-mini-item">
+      <span class="pay-mini-icon" aria-hidden="true">🏦</span>
+      <span class="pay-mini-label">Débito</span>
+    </div>
+
+    <div class="pay-mini-item">
+      <span class="pay-mini-icon" aria-hidden="true">⚡</span>
+      <span class="pay-mini-label">Pix</span>
+    </div>
+
+    <div class="pay-mini-item">
+      <span class="pay-mini-icon" aria-hidden="true">🧾</span>
+      <span class="pay-mini-label">Boleto</span>
+    </div>
+  </div>
+</div>
+
+    <section class="faq-section">
+        <div class="faq-container">
+            <div class="faq-questions">
+                <h2 class="shelf-title">Perguntas Frequentes</h2>
+                <p class="faq-intro">Tudo o que você precisa saber sobre o ecossistema PAIISE.</p>
+
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Como recebo meu acesso após a assinatura?</span>
+                            <i class="arrow-icon">+</i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>O acesso é imediato! Assim que o pagamento for confirmado, você receberá em seu e-mail as credenciais exclusivas e o link para a nossa plataforma VIP.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Funciona em Smart TVs e Celulares?</span>
+                            <i class="arrow-icon">+</i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Sim! O PAIISE é totalmente responsivo e compatível com Android, iOS, Windows, Mac e a maioria das Smart TVs modernas via navegador ou espelhamento.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Posso cancelar a qualquer momento?</span>
+                            <i class="arrow-icon">+</i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Com certeza. Não temos contratos de fidelidade. Você pode cancelar sua assinatura com apenas um clique diretamente no painel de controle.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="support-card">
+                <div class="support-inner">
+                    <div class="support-icon">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+                    </div>
+                    <h3>Ainda com dúvidas?</h3>
+                    <p>Nossos especialistas estão online para te ajudar agora mesmo via WhatsApp.</p>
+                    
+                    <div class="input-group">
+                        <input type="text" id="user-question" placeholder="Escreva sua dúvida aqui...">
+                        <button onclick="sendToWhatsApp()" class="btn-send-wa">
+                            Falar com Suporte
+                        </button>
+                    </div>
+                    <span class="status-online">● Online Agora</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="trust-disclaimer">
+        <div class="trust-container">
+            <div class="trust-content">
+                <div class="trust-badge-header">
+                    <span class="official-tag">NOTA OFICIAL</span>
+                    <div class="trust-line"></div>
+                </div>
+                
+                <h2 class="trust-title">Transparência e Qualidade <span>PAIISE</span></h2>
+                
+                <div class="trust-grid">
+                    <div class="trust-card-personal">
+                        <div class="personal-header">
+                            <div class="avatar-circle">
+                                <svg viewBox="0 0 24 24" fill="white"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                            </div>
+                            <h3>Eu uso e recomendo</h3>
+                        </div>
+                        <p>
+                            O serviço apresentado nesta página, de propriedade do ecossistema <strong>PAIISE</strong>, é o <strong>TopStreaming</strong>. Faço questão de esclarecer que este é o mesmo serviço da <strong>TopStreaming</strong>, comercializado via <strong>Kirvano</strong>.
+                        </p>
+                        <p class="highlight-text">
+                            "Eu testei pessoalmente, tenho instalado em minha casa e minha família utiliza diariamente. É um serviço de extrema confiança e performance."
+                        </p>
+                    </div>
+
+                    <div class="trust-card-platform">
+                        <h3>Plataforma Segura</h3>
+                        <p>Nossas operações são processadas pela <strong>Kirvano</strong>, uma das plataformas mais robustas do mercado brasileiro.</p>
+                        
+                        <div class="reclame-aqui-box">
+                            <div class="ra-header">
+                                <span class="ra-logo">Reclame AQUI</span>
+                                <span class="ra-status">ALTA RELEVÂNCIA</span>
+                            </div>
+                            <p>Sinta-se à vontade para conferir a reputação da <strong>Kirvano</strong> no Reclame Aqui. Transparência é o nosso primeiro pilar.</p>
+                            <a href="https://www.reclameaqui.com.br/empresa/kirvano-pagamentos/" target="_blank" class="ra-link">Verificar Reputação →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="messageWidget" class="message-widget-container">
+        <div class="envelope-wrapper" onclick="toggleChatForm()">
+            <div class="envelope">
+                <div class="lid"></div>
+                <div class="paper">
+                    <span class="notification-dot">1</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="chatFormContainer" class="chat-form-overlay">
+        <div class="chat-window">
+            <div class="chat-header">
+                <div class="author-avatar">
+                    <img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png" alt="Suporte">
+                    <span class="online-indicator"></span>
+                </div>
+                <div class="header-text">
+                    <h3>Converse conosco</h3>
+                    <p>Online agora</p>
+                </div>
+                <button class="close-chat" onclick="toggleChatForm()">&times;</button>
+            </div>
+            
+            <div id="chatBody" class="chat-body">
+                <div class="message system">
+                    <p>Olá! Ficaremos felizes em tirar suas dúvidas. Como posso te ajudar hoje?</p>
+                </div>
+            </div>
+
+            <div id="chatOptions" class="chat-options">
+                <button onclick="handlePredefinedQuery('Como recebo meu acesso?', this)">Como recebo meu acesso?</button>
+                <button onclick="handlePredefinedQuery('Funciona na minha Smart TV?', this)">Funciona na minha Smart TV?</button>
+                <button onclick="handlePredefinedQuery('Quero saber sobre a garantia.', this)">Quero saber sobre a garantia.</button>
+            </div>
+        </div>
+    </div>
+
+    <button id="backToTop" title="Subir ao topo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+
+    <footer class="footer-main">
+        <div class="footer-container">
+            <div class="footer-col branding">
+                <div class="logo">PAIISE</div>
+                <p>A maior revolução em entretenimento digital e automação. O futuro agora na sua tela.</p>
+
+                <!-- ALTERAÇÃO PEDIDA: links externos + botões bonitos animados (sem mudar estrutura do rodapé) -->
+                <div class="social-links">
+                    <a href="https://www.instagram.com/paiiseoficial/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.youtube.com/@PAIISEOFICIAL" target="_blank" rel="noopener">YouTube</a>
+                    <a href="https://wa.me/5511916072188" target="_blank" rel="noopener">WhatsApp</a>
+                    <a href="https://www.tiktok.com/@paiise_oficial" target="_blank" rel="noopener">Tik Tok</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#" onclick="event.preventDefault(); window.scrollTo({top: 0, behavior: 'smooth'});">Início</a></li>
+                    <li><a href=".main-content">Catálogo</a></li>
+                    <li><a href=".app-explanation">Como Funciona</a></li>
+                    <li><a href=".partners-section">Parceiros</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Suporte</h4>
+                <ul>
+                    <li><a href=".faq-section">Perguntas Frequentes</a></li>
+                    <li><a href=".guarantee-section">Garantia</a></li>
+                    <li><a href=".trust-disclaimer">Transparência</a></li>
+                    <li><a href="https://pay.kirvano.com/..." target="_blank">Minha Assinatura</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul class="legal-links">
+                    <li><a href="#">Termos de Uso</a></li>
+                    <li><a href="#">Privacidade</a></li>
+                    <li><p>© 2026 PAIISE. Todos os direitos reservados.</p></li>
+                    <li class="kirvano-badge">Processado por <strong>Kirvano</strong></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+        
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+
+    <!-- POPUP OFERTA -->
+<div id="offerModal" class="popup-overlay" onclick="closeOfferModal(event)">
+  <canvas id="promoFireworks" class="fireworks-canvas"></canvas>
+
+  <div class="popup-content shadow-drop" onclick="event.stopPropagation()">
+    <span class="close-popup" onclick="closeOfferModal()">&times;</span>
+
+    <div class="popup-badge">OFERTA POR TEMPO LIMITADO</div>
+
+    <h2 class="popup-title">Parabéns! 🎉</h2>
+    <p class="popup-desc">
+      Você ganhou uma DESCONTO DE <strong>R$ 4,90</strong>.
+      Garanta agora antes de expirar.
+    </p>
+
+    <div class="price-container">
+      <span class="old-price">R$ 34,80</span>
+      <span class="new-price">R$ 29,90<span>/mês</span></span>
+    </div>
+
+    <a href="https://pay.kirvano.com/64d2f1df-3435-4e01-bbdf-8b591841e0dd?aff=e07842fc-6bae-41cb-a4af-9c8dc0f4a6fe"
+       target="_blank"
+       class="cta-popup">
+      QUERO MEU ACESSO AGORA
+    </a>
+
+    <span class="security-text">🔒 Pagamento 100% Seguro via Kirvano</span>
+  </div>
+</div>
+
+
+</body>
+</html>
